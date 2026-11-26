@@ -1,6 +1,6 @@
 # From Field to Code · Del campo al código
 
-Home page of an open series of seven books for field engineers moving into modern geospatial engineering.
+Home page of an open series of nine books for field engineers moving into modern geospatial engineering.
 
 **Site:** https://elviragd-lab.github.io
 
