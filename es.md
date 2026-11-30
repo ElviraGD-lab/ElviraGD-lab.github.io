@@ -38,7 +38,7 @@ Los libros del 5 al 9 son la parte didáctica de **Pajares**, un proyecto de inv
 
 ## Dónde estoy ahora
 
-Noviembre de 2026: del libro 2 están publicados el prólogo y los capítulos 1 a 5; de los libros 1, 3, 4 y 5, el prólogo y las primeras lecciones.
+Los cinco primeros libros se están escribiendo ahora; las lecciones se publican a medida que avanza el proyecto.
 
 ## Sobre la autora
 

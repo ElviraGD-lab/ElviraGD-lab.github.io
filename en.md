@@ -38,7 +38,7 @@ Books 5–9 are the learning side of **Pajares**, an open research project on fo
 
 ## Where I am now
 
-November 2026: book 2 has its prologue and chapters 1 to 5 published; books 1, 3, 4 and 5 have their prologues and first lessons.
+The first five books are being written now; lessons are published as the project moves forward.
 
 ## About the author
 
